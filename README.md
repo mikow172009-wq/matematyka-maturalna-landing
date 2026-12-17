@@ -6,11 +6,15 @@ Responsywny, statyczny landing page w języku polskim, przygotowany do publikacj
 
 Otwórz `index.html` w przeglądarce albo uruchom prosty serwer HTTP z tego folderu, np. `python -m http.server 8000`, a następnie odwiedź `http://localhost:8000`.
 
-## Przed publikacją oferty uzupełnij
+## Zakup
 
-- cenę w `index.html` (szukaj `[UZUPEŁNIJ CENĘ]`),
-- link do płatności i konfigurację dostawy PDF przez wybraną platformę sprzedażową,
-- dane sprzedawcy, kontakt, regulamin, politykę prywatności oraz informacje o prawach konsumenta,
-- dane wydawcy w stopce.
+Cena na stronie wynosi 25,00 zł. Przyciski zakupu prowadzą do zamówienia Naffy: https://www.naffy.io/miko-555/matematyka-maturalna-2027-ebook-5at. Na stronie oferty Naffy dostępne są płatności BLIK i kartą. Przed zakupem klient podaje adres e-mail.
 
-Przycisk „Kup teraz” obecnie pokazuje informację demonstracyjną; nie prowadzi do płatności. Pełny PDF nie znajduje się w projekcie. W `assets` umieszczono jedynie dostarczoną ilustrację tła. Opinie klientów pominięto, ponieważ nie dostarczono autentycznych opinii. Strona nie zawiera fikcyjnych ocen ani obietnic wyników.
+Regulamin sprzedawcy i polityka prywatności prowadzą do dokumentów w Naffy. Przed dalszymi zmianami sprawdź, czy cena i ustawienia dostawy w Naffy są aktualne.
+
+## Przed publikacją uzupełnij
+
+- dane sprzedawcy i kontakt,
+- informacje o prawach konsumenta oraz dane wydawcy w stopce.
+
+Pełny PDF nie znajduje się w projekcie. W `assets` umieszczono jedynie dostarczoną ilustrację tła. Opinie klientów pominięto, ponieważ nie dostarczono autentycznych opinii. Strona nie zawiera fikcyjnych ocen ani obietnic wyników.
